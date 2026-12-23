@@ -1,10 +1,13 @@
 CRM Sales Performance Analysis
 
  Project Overview
-
-This project focuses on analysing CRM sales opportunity data to understand sales performance and identify areas where the business can improve revenue.
-
-The project combines SQL analysis, Power BI dashboarding, and Business Analysis documentation to convert raw sales data into useful business insights.
+ 
+ Where is the sales team winning, where is it losing, and what should management do next?
+ I took this question through requirements, SQL analysis and a Power BI dashboard.
+ Opportunities - 8,800
+ Won revenue-10M 
+ Win rate (closed deals) -63% 
+ Average won deal- 2.36K  
 
 Business Problem
 
@@ -28,6 +31,11 @@ The analysis helps answer questions such as:
 - Analyse monthly, quarterly, and yearly revenue trends.
 - Analyse won and lost sales opportunities.
 - Provide an interactive dashboard for business users.
+- 
+About the data
+- Source:[CRM Sales Opportunities, Maven Analytics](https://mavenanalytics.io/data-playground/crm-sales-opportunities)]
+- Size: 8,800 sales opportunities
+- Note: this is a practice project. The suggestions have not been tested in a real business.
 
  Tools & Technologies
 
